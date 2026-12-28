@@ -1,0 +1,16 @@
+{
+  "name": "HIGHWAY RUSH: Traffic Survival",
+  "version": "1.1.0",
+  "releaseDate": "2026-10-29",
+  "projectType": "static-browser-game",
+  "entryPoint": "index.html",
+  "engine": "Three.js r160",
+  "requiresBuildStep": false,
+  "modelsEmbeddedInHtml": true,
+  "embeddedModelCount": 31,
+  "audio": {
+    "recordedEngine": "https://lpc.opengameart.org/sites/default/files/loop_0.wav",
+    "license": "CC0",
+    "fallback": "Web Audio procedural engine/brake/skid/collision"
+  }
+}
