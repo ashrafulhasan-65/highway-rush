@@ -13,6 +13,12 @@
 
 Drive through changing environments, avoid traffic, and see how far you can survive. HIGHWAY RUSH is designed to run in a modern browser on mobile devices and desktop computers—no app installation or build process is required.
 
+## Play Online
+
+**Live Demo:** https://ashrafulhasan-65.github.io/highway-rush/
+
+The game is published with GitHub Pages. Open the link in a modern browser.
+
 ## Screenshots
 
 The images below are the actual game screens. Select any image to open it at full size.
@@ -64,19 +70,6 @@ The images below are the actual game screens. Select any image to open it at ful
 | Brake | Hold **BRAKE** | `↓` or `S` |
 | Drift / handbrake | Hold **DRIFT** | `Shift` or `X` |
 | Pause | Pause button | `Space` |
-
-## Play in your browser
-
-GitHub Pages has **not been enabled for this repository yet**. To publish the game:
-
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch **main** and folder **/(root)**, then save.
-4. After GitHub finishes publishing, the game URL will be:
-
-   **https://ashrafulhasan-65.github.io/highway-rush/**
-
-The game entry file, `index.html`, is already in the repository root.
 
 ## Technology
 
