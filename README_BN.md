@@ -21,7 +21,7 @@
 
 - Recorded engine loop-এর URL: `https://lpc.opengameart.org/sites/default/files/loop_0.wav`। এই audio asset এই package-এ binary হিসেবে embed করা যায়নি, কারণ build environment থেকে source host-এ সরাসরি download সম্ভব হয়নি। তাই ওই loop বাজতে internet access প্রয়োজন। URL লোড না হলে গেমের procedural sound fallback থাকবে।
 - এই sandbox-এ Chromium/WebGL smoke test-এ menu render হয়েছে এবং Play চাপলে state `playing`-এ গেছে; page-level JavaScript error পাওয়া যায়নি। তবে audio host DNS/network restriction-এর কারণে recorded loop playback যাচাই করা যায়নি। বাস্তব Android ফোনে একবার পরীক্ষা করা প্রয়োজন।
-- নির্মাতার ঘোষণামতে, 3D asset-গুলো Tripo 3D ও Blender-এর মিশ্র workflow-তে তৈরি এবং Blender-এ হাতে সম্পাদিত হয়েছে। তবে প্রতিটি GLB-এর generation date, paid entitlement ও editing history আলাদাভাবে যাচাই/নথিভুক্ত করা বাকি। বিস্তারিত: `docs/ASSET_LICENSES.md` ও `docs/IP_OWNERSHIP.md`।
+- নির্মাতার স্পষ্টীকরণ অনুযায়ী, Tripo 3D দিয়ে তৈরি পরীক্ষামূলক মডেলগুলো পছন্দ না হওয়ায় গেমে ব্যবহার করা হয়নি। গেমে ব্যবহৃত 3D মডেলগুলো নির্মাতা Blender-এ নিজে তৈরি করেছেন বলে জানিয়েছেন। প্রতিটি GLB-এর Blender source evidence এবং font license নথিভুক্ত করা বাকি। বিস্তারিত: `docs/ASSET_LICENSES.md` ও `docs/IP_OWNERSHIP.md`।
 
 ## ফাইল গঠন
 
