@@ -94,7 +94,6 @@ See the [copyright notice](COPYRIGHT_NOTICE.md) and [intellectual property recor
 ## Project documentation
 
 - [বাংলা release notes and usage guide](README_BN.md)
-- [Termux deployment guide](DEPLOY_TERMUX_BN.md)
 - [QA report](docs/QA_REPORT_BN.md)
 - [Change log](docs/CHANGELOG_BN.md)
 - [Asset provenance and licence notes](docs/ASSET_LICENSES.md)
