@@ -78,6 +78,12 @@ The images below are the actual game screens. Select any image to open it at ful
 - 3D models and the primary game experience are embedded in `index.html`.
 - A procedural Web Audio fallback provides engine, brake, skid, and collision sounds.
 
+## Creator-authored work and third-party components
+
+The creator states that the original frontend implementation—including the HTML, CSS, JavaScript, interface layout, menus, HUD, controls, styling and interaction logic—was created by the project creator. The creator also states that the 3D models used in the game were created in Blender. These creator-authorship claims cover only original contributions, not third-party libraries, fonts, audio or other externally sourced components.
+
+See the [copyright notice](COPYRIGHT_NOTICE.md) and [intellectual property record](docs/IP_OWNERSHIP.md) for scope and evidence limitations.
+
 ## Asset and release notes
 
 - A recorded engine loop is loaded at runtime from an external CC0 source and therefore needs an internet connection. Procedural audio remains as a fallback.
