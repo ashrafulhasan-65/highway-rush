@@ -81,7 +81,7 @@ The images below are the actual game screens. Select any image to open it at ful
 ## Asset and release notes
 
 - A recorded engine loop is loaded at runtime from an external CC0 source and therefore needs an internet connection. Procedural audio remains as a fallback.
-- The original provenance and commercial-use terms for all embedded 3D models and fonts have not been independently established. Review [the asset and licence notes](docs/ASSET_LICENSES.md) before commercial redistribution.
+- The creator reports a mixed Tripo 3D + Blender workflow with manual model editing. Per-model generation dates, paid-entitlement records and font licenses are still being documented; see [asset provenance](docs/ASSET_LICENSES.md) and the [IP record](docs/IP_OWNERSHIP.md) before commercial redistribution.
 - The supplied release includes a [QA report](docs/QA_REPORT_BN.md) and [change log](docs/CHANGELOG_BN.md). Browser smoke testing is documented; full real-device Android performance testing is still outstanding.
 - The original standalone HTML is retained in `backup/` for reference.
 
@@ -91,4 +91,7 @@ The images below are the actual game screens. Select any image to open it at ful
 - [Termux deployment guide](DEPLOY_TERMUX_BN.md)
 - [QA report](docs/QA_REPORT_BN.md)
 - [Change log](docs/CHANGELOG_BN.md)
-- [Asset and licence notes](docs/ASSET_LICENSES.md)
+- [Asset provenance and licence notes](docs/ASSET_LICENSES.md)
+- [Intellectual property record](docs/IP_OWNERSHIP.md)
+- [Copyright notice](COPYRIGHT_NOTICE.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
