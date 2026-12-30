@@ -17,6 +17,12 @@
 - CC0 উৎসের recorded engine loop যুক্ত করা হয়েছে। এটি internet থেকে load হয়; procedural Web Audio engine, brake/skid ও collision effects fallback হিসেবে থাকে।
 - Sound button এখন recorded HTML audio-ও mute/unmute করে।
 
+## নির্মাতার নিজস্ব কাজ ও কপিরাইট নোট
+
+নির্মাতার বক্তব্য অনুযায়ী, গেমটির নিজস্ব Frontend—HTML, CSS ও JavaScript কোড, UI layout, menu, HUD, button, controls, visual styling এবং interaction logic—নির্মাতা নিজেই তৈরি করেছেন। গেমে ব্যবহৃত 3D model-গুলোও Blender-এ নির্মাতার নিজের তৈরি বলে জানানো হয়েছে। এই দাবি কেবল মৌলিক নিজস্ব কাজের ক্ষেত্রে প্রযোজ্য; Three.js, font, audio বা অন্য third-party উপাদান এতে অন্তর্ভুক্ত নয়।
+
+বিস্তারিত: `COPYRIGHT_NOTICE.md` এবং `docs/IP_OWNERSHIP.md`।
+
 ## গুরুত্বপূর্ণ সীমাবদ্ধতা
 
 - Recorded engine loop-এর URL: `https://lpc.opengameart.org/sites/default/files/loop_0.wav`। এই audio asset এই package-এ binary হিসেবে embed করা যায়নি, কারণ build environment থেকে source host-এ সরাসরি download সম্ভব হয়নি। তাই ওই loop বাজতে internet access প্রয়োজন। URL লোড না হলে গেমের procedural sound fallback থাকবে।
