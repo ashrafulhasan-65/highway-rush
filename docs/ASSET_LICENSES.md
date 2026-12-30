@@ -2,42 +2,31 @@
 
 Last reviewed: 2026-12-30
 
-This document separates the creator's statements from items independently verified in the repository and from matters that still require evidence. It is not a legal opinion or a guarantee that every asset is copyrightable in every jurisdiction.
+This document distinguishes the creator's declaration from items independently verified in the repository. It is a project disclosure, not a legal opinion or a guarantee of copyright protection in every jurisdiction.
 
-## 1. Creator declaration — 3D assets
+## 1. 3D assets used in HIGHWAY RUSH
 
-The project creator has declared that the 3D assets used in HIGHWAY RUSH were produced through a mixed workflow involving Tripo 3D and Blender, and that the creator manually edited or modified models in Blender.
+The project creator has clarified that Tripo 3D was used to generate trial models, but those Tripo-generated models were not selected for or incorporated into the game because the creator was dissatisfied with them.
 
-The creator has also declared that a Tripo paid plan was used. Under Tripo's Terms of User Agreement, content generated or created while an active paid subscription is in force, or through paid entitlements, is treated as "Paid Content". Rights the user lawfully holds in Paid Content remain with the user, subject to applicable law, third-party rights and the Terms. A later subscription does not retroactively convert earlier Free Outputs into Paid Content.
+**The creator states that the 3D models actually used in HIGHWAY RUSH were created in Blender by the creator.** Accordingly, Tripo-generated trial outputs are not claimed as game assets and are not included in the project's asset-ownership claim.
 
-**Important evidence limitation:** the repository currently embeds 31 GLB assets in `index.html`, but the available repository documentation does not map each GLB to its Tripo generation record, Blender source project, generation date, subscription status, or editing history. The mixed workflow and paid-plan status above are creator declarations; they have not yet been independently verified for each of the 31 files.
+The repository embeds 31 GLB assets in `index.html`. The creator's declaration is that these used models are Blender-created. The repository does not currently include a per-model source inventory, original .blend files, screenshots, or edit history independently proving the creation process for each embedded GLB. The declaration should therefore be supported by retaining those records privately.
 
-Do not interpret this document as claiming that all 31 GLBs were generated during an active paid subscription. Each asset should be classified individually before making an exclusive-ownership or commercial-rights representation.
+## 2. Blender-created models
 
-## 2. Tripo 3D terms relevant to this project
+Original meshes, geometry, textures, UV work, rigging, animation and other original expressive modelling created by the project creator in Blender may qualify as human-authored works under applicable copyright law.
 
-The Tripo Terms of User Agreement available on 2026-12-30 state, in summary:
+Blender is the software used to create the work; it does not acquire ownership of the creator's original work merely because it was made in Blender.
 
-- "Paid Content" includes content uploaded, generated or created during an active paid subscription, or through purchased/used paid entitlements.
-- Subject to applicable law, third-party rights and the Agreement, the user may use, modify, adapt, distribute, license and commercially exploit Paid Content.
-- Paid Content retains its status after a subscription expires, is cancelled or downgraded.
-- Free Outputs remain subject to the waiver/public-license arrangement that applied when they were created; a later paid subscription does not automatically change their status.
-- If Paid Content is voluntarily made public on Tripo, other Tripo users receive a personal, non-commercial license while it remains public; previously downloaded copies may continue to be used under the applicable terms.
-- Tripo does not guarantee that generated outputs are unique or copyrightable in every jurisdiction. The user remains responsible for checking input rights and possible third-party infringement.
+If any model contains downloaded textures, reference images, third-party meshes, materials or other external content, those components must be identified and their licenses checked separately. A Blender project file does not automatically clear rights in imported materials.
 
-Official references:
-- Terms of User Agreement: https://www.tripo3d.ai/terms (Sections 3.1, 3.2, 5.2 and 5.3; last updated 2026-11-13 when reviewed)
-- Commercial-use guide: https://www.tripo3d.ai/help/privacy-policy/how-to-use-tripo-models-commercially
+## 3. Tripo 3D — unused trial outputs
 
-The Terms in force on the actual generation date and the user's account/plan records are the key evidence. This note records the terms reviewed on the date above and does not replace archived copies of the terms.
+The creator reports using Tripo 3D to generate models for consideration, but states that those outputs were rejected and not used in the released game.
 
-## 3. Blender-created and manually edited work
+No Tripo-generated model is represented here as an embedded or shipped HIGHWAY RUSH asset. Tripo's terms may govern the unused trial outputs themselves, but those terms are not relied upon to claim ownership of the Blender-created models used in the game.
 
-Original meshes, geometry, textures, UV work, rigging, animation, and other expressive modelling created by the project creator in Blender may qualify as the creator's human-authored work, subject to the facts and applicable law.
-
-Where a Tripo-generated model was subsequently edited in Blender, the creator may have rights in their original human-authored modifications and selection/arrangement. That does not automatically make the underlying AI-generated portion exclusively copyrightable or erase any third-party rights in the input material.
-
-Blender is software used to create the work; using Blender does not itself transfer ownership of the creator's original work to Blender.
+Official Tripo terms, relevant only to the unused trial outputs: https://www.tripo3d.ai/terms
 
 ## 4. Recorded game audio
 
@@ -51,7 +40,7 @@ The game loads this audio from the external URL at runtime; procedural audio is 
 
 ## 5. Three.js
 
-The game uses Three.js revision 160. The upstream MIT license is reproduced in `THIRD_PARTY_NOTICES.md`. The Three.js license applies to Three.js, not to the creator's original game code or models.
+The game uses Three.js revision 160. The upstream MIT license is reproduced in `THIRD_PARTY_NOTICES.md`. The Three.js license applies to Three.js, not to the creator's original game code or Blender-created models.
 
 Upstream license: https://github.com/mrdoob/three.js/blob/r160/LICENSE
 
@@ -61,26 +50,25 @@ The current HTML contains embedded font data and CSS family names including Barl
 
 Do not describe the font files as creator-owned. Before commercial distribution, identify each embedded font file and retain the applicable license and attribution/notice, if required.
 
-## 7. Required asset evidence register
+## 7. Recommended private evidence register
 
-Create a private evidence record for each of the 31 embedded GLBs. Recommended fields:
+For each of the 31 embedded GLBs, retain:
 
 | Field | Evidence to retain |
 |---|---|
 | Asset identifier | GLB filename/key or stable index from the embedded asset map |
-| Creation route | Tripo-generated / Blender-original / Tripo then Blender |
-| Tripo generation date | Asset history or export record |
-| Tripo plan status | Invoice, subscription history or account billing record showing active paid entitlement |
-| Tripo visibility | Private/public status when relevant |
-| Input provenance | Original prompt, reference image or source material and proof of rights |
-| Blender contribution | Original .blend file, screenshots, edit history, or notes describing the human modifications |
+| Creation route | Blender original modelling / Blender modification |
+| Original project | Corresponding `.blend` file, if available |
+| Human creation evidence | Screenshots, viewport captures, edit history, notes or intermediate exports |
 | Final file | Exported GLB and a cryptographic hash |
-| Third-party dependencies | Any textures, fonts, images, models or other material incorporated |
+| Imported components | Textures, images, meshes, materials or other external components and their licenses |
 
-Do not publish receipts, account identifiers, private prompts, personal data or private project files in a public repository. Keep those in a secure private evidence archive.
+Do not publish private project files, personal data or account information in a public repository. Keep source project files and evidence in a secure private archive.
 
 ## 8. Current conclusion
 
-The creator's declaration of a paid Tripo + Blender workflow supports a more specific provenance account than the previous "unknown creator" wording. However, the available repository files do not yet prove the generation plan and editing history for every embedded GLB. The defensible public statement is therefore that the creator reports using Tripo 3D and Blender with manual editing, while asset-by-asset provenance evidence is being organized.
+The creator has clarified that Tripo-generated trial models were not used in HIGHWAY RUSH and that the 3D models actually used were created in Blender. The previous description of the shipped models as a Tripo + Blender mixed workflow is withdrawn.
 
-No blanket claim is made that every AI-generated portion is exclusively copyrightable in Bangladesh, the United States, the United Kingdom or the UAE.
+The defensible public statement is that the creator reports creating the game's used 3D models in Blender. Per-model source evidence and the provenance of embedded fonts remain to be documented.
+
+No blanket claim is made that every component in the game is creator-owned; identified third-party components remain subject to their respective licenses.
