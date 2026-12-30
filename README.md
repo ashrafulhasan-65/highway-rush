@@ -81,7 +81,7 @@ The images below are the actual game screens. Select any image to open it at ful
 ## Asset and release notes
 
 - A recorded engine loop is loaded at runtime from an external CC0 source and therefore needs an internet connection. Procedural audio remains as a fallback.
-- The creator reports a mixed Tripo 3D + Blender workflow with manual model editing. Per-model generation dates, paid-entitlement records and font licenses are still being documented; see [asset provenance](docs/ASSET_LICENSES.md) and the [IP record](docs/IP_OWNERSHIP.md) before commercial redistribution.
+- The creator reports that the 3D models used in the game were created in Blender. Tripo-generated trial models were rejected and were not incorporated; per-model Blender source evidence and font licenses are still being documented.
 - The supplied release includes a [QA report](docs/QA_REPORT_BN.md) and [change log](docs/CHANGELOG_BN.md). Browser smoke testing is documented; full real-device Android performance testing is still outstanding.
 - The original standalone HTML is retained in `backup/` for reference.
 
