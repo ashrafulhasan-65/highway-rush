@@ -15,3 +15,20 @@
 - প্রতিটি embedded model-এর provenance/license এবং player car visual-এর real-device comparison।
 
 এটি একটি browser smoke test; সম্পূর্ণ device QA বা performance certification নয়।
+
+
+## CrazyGames update — 2027-01-01 (v1.1.1)
+
+### Source-level checks
+- Automatic fullscreen request removed from the Play/Restart flow; CrazyGames is expected to provide its own fullscreen control.
+- `navigator.maxTouchPoints` removed from mobile-control detection. The current fallback uses the primary pointer media query (`pointer: coarse`); CrazyGames SDK `user.systemInfo.device.type` is the recommended platform-aware detection source if SDK integration is added.
+- Project entry file remains a single static HTML file (~3.06 MB), below CrazyGames' 50 MB initial-download limit for builds without the SDK.
+
+### Not yet verified — do not treat as passed
+- Physical Android phone/tablet gameplay, touch controls, safe-area behavior, orientation and long-run performance.
+- Desktop mouse/keyboard gameplay and touch-screen laptop classification.
+- CrazyGames Developer Portal Preview and its QA checks.
+- Embedded Barlow / Barlow Condensed / Orbitron font binaries: exact source/version/license files have not yet been tied to the embedded data. Keep the existing license status unresolved until verified.
+- Runtime external audio URL loading time and fallback behavior on CrazyGames.
+
+**Status:** code changes prepared on a separate branch; not a completed platform QA certification or submission.
